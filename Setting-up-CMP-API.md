@@ -9,7 +9,7 @@
 4. Execute `sudo composer install` in _/opt/lampp/htdocs/ecyano-api/app_
 ### Set Virtual Host
 5. Change to XAMPP _etc/_ subdirectory (`cd /opt/lampp/etc`) and open **httpd.conf** file in a text editor (`gedit httpd.conf`), within the file, either find & uncomment the following line: `Include etc/extra/httpd-vhosts.conf`, or paste it in the file.
-6. EDIT configuration file: Open **httpd-vhosts.conf** file in the _etc/extra/_ subdirectory of your XAMPP installation. Append following lines at the end of the file:
+6. EDIT configuration file: Open **httpd-vhosts.conf** file in the _etc/extra/_ subdirectory of your XAMPP installation. It may contain some virtual hosts by default, you can remove or comment those. Append following lines at the end of the file:
 ```html
 <VirtualHost *:80>
 	DocumentRoot "/opt/lampp/htdocs/"
