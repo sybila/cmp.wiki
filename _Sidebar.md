@@ -3,4 +3,5 @@
 * CMP data model
 ## CMP setup
 * **[DATA API setup](https://github.com/sybila/cmp/wiki/Setting-up-CMP-API)**
-* Front-end setup //TODO
+* DATABASE
+* FRONT-END setup //TODO
