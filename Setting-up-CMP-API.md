@@ -3,7 +3,7 @@
 # Localhost
 ## Linux & XAMPP:
 ### Prepare API directory
-1. Change to your XAMPP installation subdirectory that contains your web projects (typically _/opt/lampp/htdocs_) and execute `sudo git clone https://github.com/sybila/ecyano-api.git` in the folder 
+1. Change to your [XAMPP](https://www.apachefriends.org/index.html) installation subdirectory that contains your web projects (typically _/opt/lampp/htdocs_) and execute `sudo git clone https://github.com/sybila/ecyano-api.git` in the folder 
 2. Create writeable dirs **cache/proxies** and **logs** in _/opt/lampp/htdocs/ecyano-api_
 3. Set the database connection file _/opt/lampp/htdocs/ecyano-api/app/**settings.local.php**_
 4. Execute `sudo composer install` in _/opt/lampp/htdocs/ecyano-api/app_
