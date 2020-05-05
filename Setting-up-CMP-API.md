@@ -24,7 +24,7 @@
 
 First block is default VH, used for all non-matched requests. Second sets up VH named localhost.eapi, you can adjust this name accordingly.
 
-7. Final step, change to Linux __/etc__ directory and add the following line into the hosts file (`gedit /etc/hosts`):
+7. Final step, change to Linux _/etc_ directory and add the following line into the **hosts** file (`gedit /etc/hosts`):
 **127.0.0.1	localhost.eapi**
 
 8. Restart your server. Type localhost.eapi in your web browser and the API version should pop up.
