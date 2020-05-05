@@ -10,15 +10,15 @@
 ### Set Virtual Host
 5. Change to XAMPP etc/ subdirectory (`cd /opt/lampp/etc`) and open httpd.conf file in a text editor (`gedit httpd.conf`), within the file, either find & uncomment the following line: `Include etc/extra/httpd-vhosts.conf`, or paste it in the file.
 6. EDIT configuration file: Open httpd-vhosts.conf file in the etc/extra/ subdirectory of your XAMPP installation. Append following lines at the end of the file:
-`<VirtualHost *:80>`
-	`DocumentRoot "/opt/lampp/htdocs/"`
-	`ServerName localhost`
-`</VirtualHost>`
-`<VirtualHost *:80>`
-	`ServerAdmin localhost`
-	`DocumentRoot "/opt/lampp/htdocs/ecyano-api/www"`
-	`ServerName localhost.eapi`
-`</VirtualHost>`
+> <VirtualHost *:80>
+> 	DocumentRoot "/opt/lampp/htdocs/"
+> 	ServerName localhost
+> </VirtualHost>
+> <VirtualHost *:80>
+> 	ServerAdmin localhost
+> 	DocumentRoot "/opt/lampp/htdocs/ecyano-api/www"
+> 	ServerName localhost.eapi
+> </VirtualHost>
 
 First block is default VH, used for all non-matched requests. Second sets up VH named localhost.eapi
 
