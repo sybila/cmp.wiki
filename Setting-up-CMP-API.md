@@ -20,6 +20,8 @@
  	ServerName localhost.eapi
 </VirtualHost>
 
+***
+
 First block is default VH, used for all non-matched requests. Second sets up VH named localhost.eapi
 
 7. Final step, change to Linux /etc directory and add the following line into the hosts file (gedit /etc/hosts):
