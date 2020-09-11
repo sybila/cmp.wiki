@@ -1,6 +1,6 @@
 ## Introduction
 * **[What is CMP?](https://github.com/sybila/cmp/wiki)**
->* **[BCS module](https://github.com/sybila/cmp/wiki)**
+>* **[BCS module](https://github.com/sybila/cmp/wiki/BCS-module)**
 >* **[Model module](https://github.com/sybila/cmp/wiki/Models)**
 >* **[Experiment module](https://github.com/sybila/cmp/wiki/Experiments)**
 >* **[Bioquantities module](https://github.com/sybila/cmp/wiki/Bioquantities)**
