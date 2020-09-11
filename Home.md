@@ -1,7 +1,6 @@
 ## What is a **C****M****P**?
 
-Comprehensive Modelling Platform is a gen-
-eral framework for public sharing, annotation,
+Comprehensive Modelling Platform is a general framework for public sharing, annotation,
 and visualisation of domain-specific dynamical
 models and wet-lab experiments. The platform
 is unique in integrating abstract mathematical
