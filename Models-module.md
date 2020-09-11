@@ -1,0 +1,3 @@
+## Model repository 
+
+The model module provides a collection of mathematical models relevant in the context of biological processes. Models are represented as a set of differential equations, linked to entities and rules in BCS. Such mapping serves for easier determination of model’s overlaps and connections with each other, including the easier revelation of their biological meaning. The module provides interface for import to and export from SBML documents.
