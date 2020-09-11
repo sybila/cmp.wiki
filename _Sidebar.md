@@ -3,7 +3,7 @@
 >* **[BCS module](https://github.com/sybila/cmp/wiki)**
 >* **[Model module](https://github.com/sybila/cmp/wiki)**
 >* **[Experiment module](https://github.com/sybila/cmp/wiki)**
->* **[Bioquantities module](https://github.com/sybila/cmp/wiki)**
+>* **[Bioquantities module](https://github.com/sybila/cmp/wiki/Bioquantities)**
 >* **[CMP data model](https://github.com/sybila/cmp/wiki)**
 * **[DATA API documentation](https://github.com/sybila/cmp/wiki/DATA-api-documentation)**
 ## CMP setup
