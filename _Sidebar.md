@@ -8,5 +8,4 @@
 * **[DATA API documentation](https://github.com/sybila/cmp/wiki/CMP-api-documentation)**
 ## CMP setup
 * **[DATA API setup](https://github.com/sybila/cmp/wiki/Setting-up-CMP-API)**
-* DATABASE
-* FRONT-END setup //TODO
+* **[FRONT-END](https://github.com/sybila/cmp-frontend)**
